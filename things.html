@@ -1,0 +1,296 @@
+<html>
+    <style>
+      body{
+        background-color:rgba(255, 99, 71, 0.5) ;
+      }  
+      *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4efe7;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+    border-bottom:1px solid #d6d0c8;
+}
+
+header h1{
+    font-size:38px;
+}
+
+header span{
+    color:#c75b2b;
+}
+
+nav a{
+    text-decoration:none;
+    color:#444;
+    margin:0 20px;
+    font-size:18px;
+}
+
+.cart-btn{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:black;
+    color:white;
+    cursor:pointer;
+}
+
+.products{
+    width:90%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:transparent;
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    background:white;
+    border-radius:10px;
+    transition:.4s;
+}
+
+.card img:hover{
+    transform:scale(1.04);
+}
+
+.card h3{
+    margin-top:15px;
+    font-size:26px;
+}
+
+.details{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:10px 0 20px;
+}
+
+.details p{
+    color:#666;
+    font-size:14px;
+}
+
+.details span{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    background:black;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card button:hover{
+    background:#333;
+}
+
+      
+    </style>
+    <title>shop</title>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumen Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Lumen<span>.</span></h1>
+
+    <nav>
+        <a href="#">Shop</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <button class="cart-btn">
+    Cart - <span id="cartCount">0</span>
+</button>
+</header>
+
+<section class="products">
+
+    <div class="card">
+        <img src="C:\Users\ACER\Documents\html -website\landing_img\mug.jpg" >
+        <h3>Stoneware Mug</h3>
+        <div class="details">
+            <p>Hand-thrown, matte glaze</p>
+            <span>$28.00</span>
+        </div>
+    <button class="add-cart">Add to cart</button>
+    </div>
+
+    <div class="card">
+        <img src="C:\Users\ACER\Documents\html -website\landing_img\apron.jpg" alt="">
+        <h3>Linen Apron</h3>
+        <div class="details">
+            <p>Washed Belgian linen</p>
+            <span>$64.00</span>
+        </div>
+    <button class="add-cart">Add to cart</button>
+    </div>
+
+    <div class="card">
+        <img src="C:\Users\ACER\Documents\html -website\landing_img\vase.jpg" alt="">
+        <h3>Ceramic Vase</h3>
+        <div class="details">
+            <p>Modern handmade vase</p>
+            <span>$45.00</span>
+        </div>
+    <button class="add-cart">Add to cart</button>
+    </div>
+
+    <div class="card">
+        <img src="C:\Users\ACER\Documents\html -website\landing_img\bowl.jpg" alt="">
+        <h3>Wooden Bowl</h3>
+        <div class="details">
+            <p>Natural oak finish</p>
+            <span>$38.00</span>
+        </div>
+    <button class="add-cart">Add to cart</button>
+    </div>
+    <div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\plate.jpg" alt="">
+    <h3>Ceramic Plate</h3>
+    <div class="details">
+        <p>Handcrafted dinner plate</p>
+        <span>$22.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+<div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\candle.jpg" alt="">
+    <h3>Scented Candle</h3>
+    <div class="details">
+        <p>Lavender aroma candle</p>
+        <span>$18.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+<div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\basket.jpg" alt="">
+    <h3>Woven Basket</h3>
+    <div class="details">
+        <p>Natural seagrass basket</p>
+        <span>$34.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+<div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\teapot.jpg" alt="">
+    <h3>Stoneware Teapot</h3>
+    <div class="details">
+        <p>Rustic tea serving pot</p>
+        <span>$52.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+<div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\clock.jpg" alt="">
+    <h3>Wooden Clock</h3>
+    <div class="details">
+        <p>Minimalist wall decor</p>
+        <span>$49.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+<div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\lamp.jpg" alt="">
+    <h3>Table Lamp</h3>
+    <div class="details">
+        <p>Soft warm lighting</p>
+        <span>$78.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+<div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\blanket.jpg" alt="">
+    <h3>Cotton Blanket</h3>
+    <div class="details">
+        <p>Premium woven cotton</p>
+        <span>$56.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+<div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\chair.jpg" alt="">
+    <h3>Accent Chair</h3>
+    <div class="details">
+        <p>Modern living room chair</p>
+        <span>$120.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+<div class="card">
+    <img src="C:\Users\ACER\Documents\html -website\landing_img\plant.jpg" alt="">
+    <h3>Indoor Plant</h3>
+    <div class="details">
+        <p>Decorative green plant</p>
+        <span>$26.00</span>
+    </div>
+    <button class="add-cart">Add to cart</button>
+</div>
+
+</section>
+
+</body>
+<script>
+let cartCount = 0;
+
+document.addEventListener("click", function(e){
+
+    if(e.target.classList.contains("add-cart")){
+
+        cartCount++;
+
+        document.getElementById("cartCount").textContent = cartCount;
+
+        e.target.textContent = "Added ✓";
+        e.target.style.background = "green";
+        e.target.style.color = "white";
+
+        setTimeout(() => {
+            e.target.textContent = "Add to Cart";
+            e.target.style.background = "";
+            e.target.style.color = "";
+        }, 1000);
+    }
+
+});
+</script>
+</html>
